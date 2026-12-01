@@ -75,7 +75,6 @@
       justify-content: center !important;
     }
     .hero-teaser img { width: 100%; height: 100%; display: block; border-radius: 16px; object-fit: cover; }
-    /* Play-кнопка — золотистая, в тон светящимся линиям на фото */
     .hero-teaser .play-btn {
       position: absolute !important;
       top: 50% !important;
@@ -84,19 +83,9 @@
       bottom: auto !important;
       transform: translate(-50%, -50%) !important;
       margin: 0 !important;
-      width: 72px; height: 72px;
-      color: #F3DFA0;
-      display: flex; align-items: center; justify-content: center;
-      background: rgba(10, 22, 14, 0.30);
-      border-radius: 50%;
-      filter: drop-shadow(0 0 10px rgba(243, 223, 160, .55));
-      transition: color .2s, background .2s, filter .2s;
+      width: 72px; height: 72px; color: #fff; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,0.35); border-radius: 50%; transition: background 0.2s;
     }
-    .hero-teaser .play-btn:hover {
-      color: #FFF3C9;
-      background: rgba(10, 22, 14, 0.45);
-      filter: drop-shadow(0 0 16px rgba(255, 243, 201, .8));
-    }
+    .hero-teaser .play-btn:hover { background: rgba(0,0,0,0.55); }
     .hero-teaser .play-btn svg { width: 100%; height: 100%; }
     /* Причины справа, в столбик — 1/3 ширины, компактные по высоте */
     .hero-reasons { margin: 0 !important; flex: 1 1 0 !important; min-width: 0 !important; width: auto !important; max-width: none !important; }
